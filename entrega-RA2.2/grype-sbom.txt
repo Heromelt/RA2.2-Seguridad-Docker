@@ -1,0 +1,595 @@
+NAME                       INSTALLED    FIXED IN                              TYPE          VULNERABILITY        SEVERITY  EPSS            RISK          
+log4j-core                 2.14.1       2.15.0                                java-archive  GHSA-jfh8-c2jp-5v3q  Critical  100.0% (100th)  100.0  (kev)  
+tomcat-embed-core          9.0.55       *9.0.99, 10.1.35, 11.0.3              java-archive  CVE-2025-24813       Critical  99.9% (99th)    99.2   (kev)  
+log4j-core                 2.14.1       2.16.0                                java-archive  GHSA-7rjr-3q55-vv33  Critical  100.0% (99th)   99.0   (kev)  
+spring-beans               5.3.13       5.3.18                                java-archive  GHSA-36p3-wjmg-h94x  Critical  99.6% (99th)    98.7   (kev)  
+spring-webmvc              5.3.13       5.3.18                                java-archive  GHSA-36p3-wjmg-h94x  Critical  99.6% (99th)    98.7   (kev)  
+tomcat-embed-core          9.0.55       9.0.99                                java-archive  GHSA-83qj-6fr2-vhqg  Critical  99.9% (99th)    97.1   (kev)  
+freetype                   2.9.1-r1                                           apk           CVE-2020-15999       Critical  63.9% (99th)    88.4   (kev)  
+freetype                   2.9.1-r1                                           apk           CVE-2025-27363       High      27.8% (98th)    81.9   (kev)  
+log4j-core                 2.14.1       2.17.0                                java-archive  GHSA-p6xc-xr62-6r2g  High      100.0% (99th)   80.5          
+tomcat-embed-core          9.0.55       8.5.94, *9.0.81, 10.1.14, 11.0.0-M12  java-archive  CVE-2023-44487       High      100.0% (99th)   78.8   (kev)  
+snakeyaml                  1.29         2.0                                   java-archive  GHSA-mjmj-j48q-9wg2  High      99.5% (99th)    78.6          
+tomcat-embed-core          9.0.55       9.0.81                                java-archive  GHSA-qppj-fm5r-hxr3  Medium    100.0% (99th)   58.3   (kev)  
+log4j-core                 2.14.1       2.17.1                                java-archive  GHSA-8489-44mv-ggj8  Medium    97.9% (99th)    56.8          
+sqlite-libs                3.24.0-r0    3.25.3-r1                             apk           CVE-2019-8457        Critical  48.5% (98th)    45.6          
+sqlite-libs                3.24.0-r0                                          apk           CVE-2025-6965        High      60.5% (99th)    45.3          
+spring-webmvc              5.3.13                                             java-archive  GHSA-g5vr-rgqm-vf78  High      56.5% (99th)    42.3          
+tomcat-embed-core          9.0.55       9.0.109                               java-archive  GHSA-wmwf-9ccg-fff5  High      55.9% (99th)    42.2          
+tomcat-embed-core          9.0.55       *9.0.109, 10.1.45, 11.0.11            java-archive  CVE-2025-55752       High      55.9% (99th)    41.9          
+tomcat-embed-core          9.0.55       *9.0.98, 10.1.34, 11.0.2              java-archive  CVE-2024-50379       Critical  42.7% (98th)    40.2          
+zlib                       1.2.11-r1                                          apk           CVE-2018-25032       High      51.7% (98th)    36.6          
+tomcat-embed-core          9.0.55       9.0.71                                java-archive  GHSA-hfrx-6qgj-fp6c  High      48.8% (98th)    36.6          
+tomcat-embed-core          9.0.55       9.0.98                                java-archive  GHSA-5j33-cvvr-w245  High      42.7% (98th)    34.2          
+spring-web                 5.3.13       6.0.0                                 java-archive  GHSA-4wrc-f8pq-fpqp  Critical  33.2% (98th)    31.2          
+busybox                    1.28.4-r2                                          apk           CVE-2018-1000517     Critical  32.3% (98th)    28.2          
+ssl_client                 1.28.4-r2                                          apk           CVE-2018-1000517     Critical  32.3% (98th)    28.2          
+tomcat-embed-core          9.0.55       9.0.106                               java-archive  GHSA-h3gc-qfqq-6h8f  High      31.7% (98th)    24.7          
+tomcat-embed-core          9.0.55       *9.0.106, 10.1.42, 11.0.8             java-archive  CVE-2025-48988       High      31.7% (98th)    23.8          
+spring-expression          5.3.13       5.3.17                                java-archive  GHSA-558x-2xjg-6232  Medium    36.9% (98th)    21.2          
+openjdk8                   8.181.13-r0  8.212.04-r0                           apk           CVE-2019-2684        Medium    37.6% (98th)    20.5          
+openjdk8-jre               8.181.13-r0  8.212.04-r0                           apk           CVE-2019-2684        Medium    37.6% (98th)    20.5          
+openjdk8-jre-base          8.181.13-r0  8.212.04-r0                           apk           CVE-2019-2684        Medium    37.6% (98th)    20.5          
+openjdk8-jre-lib           8.181.13-r0  8.212.04-r0                           apk           CVE-2019-2684        Medium    37.6% (98th)    20.5          
+tomcat-embed-core          9.0.55       *9.0.98, 10.1.34, 11.0.2              java-archive  CVE-2024-56337       Critical  20.7% (97th)    19.5          
+zlib                       1.2.11-r1                                          apk           CVE-2022-37434       Critical  19.2% (97th)    18.1          
+sqlite-libs                3.24.0-r0                                          apk           CVE-2022-35737       High      23.6% (97th)    17.7          
+tomcat-embed-core          9.0.55       8.5.99, *9.0.86, 10.1.19, 11.0.0-M17  java-archive  CVE-2024-24549       High      23.1% (97th)    17.3          
+spring-webmvc              5.3.13                                             java-archive  GHSA-cx7f-g6mp-7hqm  High      21.3% (97th)    15.9          
+tomcat-embed-core          9.0.55       9.0.98                                java-archive  GHSA-27hp-xhwr-wr2m  High      20.7% (97th)    15.2          
+tomcat-embed-core          9.0.55       9.0.86                                java-archive  GHSA-7w75-32cg-r6g2  Medium    23.1% (97th)    13.9          
+tomcat-embed-core          9.0.55       *9.0.101, 10.1.37, 11.0.5             java-archive  CVE-2026-50229       Medium    18.3% (97th)    10.2          
+openjdk8                   8.181.13-r0  8.212.04-r0                           apk           CVE-2019-2698        High      12.0% (96th)    9.4           
+openjdk8-jre               8.181.13-r0  8.212.04-r0                           apk           CVE-2019-2698        High      12.0% (96th)    9.4           
+openjdk8-jre-base          8.181.13-r0  8.212.04-r0                           apk           CVE-2019-2698        High      12.0% (96th)    9.4           
+openjdk8-jre-lib           8.181.13-r0  8.212.04-r0                           apk           CVE-2019-2698        High      12.0% (96th)    9.4           
+sqlite-libs                3.24.0-r0    3.25.3-r0                             apk           CVE-2018-20346       High      10.3% (95th)    8.0           
+libbz2                     1.0.6-r6     1.0.6-r7                              apk           CVE-2019-12900       Critical  8.0% (94th)     7.6           
+sqlite-libs                3.24.0-r0                                          apk           CVE-2020-11656       Critical  7.7% (94th)     6.8           
+tomcat-embed-core          9.0.55       *9.0.116, 10.1.53, 11.0.19            java-archive  CVE-2026-29146       High      8.8% (95th)     6.6           
+sqlite-libs                3.24.0-r0                                          apk           CVE-2019-19646       Critical  6.9% (94th)     6.1           
+tomcat-embed-core          9.0.55       *9.0.96, 10.1.31, 11.0.0              java-archive  CVE-2024-52316       Critical  6.2% (93rd)     5.9           
+openjdk8                   8.181.13-r0  8.191.12-r0                           apk           CVE-2018-3149        High      7.2% (94th)     5.7           
+openjdk8-jre               8.181.13-r0  8.191.12-r0                           apk           CVE-2018-3149        High      7.2% (94th)     5.7           
+openjdk8-jre-base          8.181.13-r0  8.191.12-r0                           apk           CVE-2018-3149        High      7.2% (94th)     5.7           
+openjdk8-jre-lib           8.181.13-r0  8.191.12-r0                           apk           CVE-2018-3149        High      7.2% (94th)     5.7           
+sqlite-libs                3.24.0-r0                                          apk           CVE-2018-20506       High      7.6% (94th)     5.7           
+busybox                    1.28.4-r2                                          apk           CVE-2018-20679       High      7.7% (94th)     5.4           
+ssl_client                 1.28.4-r2                                          apk           CVE-2018-20679       High      7.7% (94th)     5.4           
+libpng                     1.6.34-r1    1.6.37-r0                             apk           CVE-2019-7317        Medium    9.4% (95th)     4.8           
+openjdk8                   8.181.13-r0  8.222.10-r0                           apk           CVE-2019-7317        Medium    9.4% (95th)     4.8           
+openjdk8-jre               8.181.13-r0  8.222.10-r0                           apk           CVE-2019-7317        Medium    9.4% (95th)     4.8           
+openjdk8-jre-base          8.181.13-r0  8.222.10-r0                           apk           CVE-2019-7317        Medium    9.4% (95th)     4.8           
+openjdk8-jre-lib           8.181.13-r0  8.222.10-r0                           apk           CVE-2019-7317        Medium    9.4% (95th)     4.8           
+sqlite-libs                3.24.0-r0                                          apk           CVE-2018-20505       High      7.0% (94th)     4.8           
+tomcat-embed-core          9.0.55       9.0.109                               java-archive  GHSA-vfww-5hm6-hx2j  Low       10.7% (96th)    4.8           
+spring-context             5.3.13       5.3.19                                java-archive  GHSA-g5mm-vmx4-3rg7  High      5.7% (93rd)     4.2           
+tomcat-embed-core          9.0.55       *9.0.104, 10.1.40, 11.0.6             java-archive  CVE-2025-31651       Critical  4.3% (91st)     4.1           
+openjdk8                   8.181.13-r0  8.252.09-r0                           apk           CVE-2020-2803        High      5.1% (92nd)     4.1           
+openjdk8-jre               8.181.13-r0  8.252.09-r0                           apk           CVE-2020-2803        High      5.1% (92nd)     4.1           
+openjdk8-jre-base          8.181.13-r0  8.252.09-r0                           apk           CVE-2020-2803        High      5.1% (92nd)     4.1           
+openjdk8-jre-lib           8.181.13-r0  8.252.09-r0                           apk           CVE-2020-2803        High      5.1% (92nd)     4.1           
+openjdk8                   8.181.13-r0  8.191.12-r0                           apk           CVE-2018-3214        Medium    7.5% (94th)     3.9           
+openjdk8-jre               8.181.13-r0  8.191.12-r0                           apk           CVE-2018-3214        Medium    7.5% (94th)     3.9           
+openjdk8-jre-base          8.181.13-r0  8.191.12-r0                           apk           CVE-2018-3214        Medium    7.5% (94th)     3.9           
+openjdk8-jre-lib           8.181.13-r0  8.191.12-r0                           apk           CVE-2018-3214        Medium    7.5% (94th)     3.9           
+jackson-databind           2.13.0       2.13.2.1                              java-archive  GHSA-57j2-w4cx-62h2  High      4.9% (92nd)     3.6           
+tomcat-embed-core          9.0.55       9.0.90                                java-archive  GHSA-wm9w-rjj3-j356  High      4.6% (92nd)     3.6           
+tomcat-embed-core          9.0.55       9.0.80                                java-archive  GHSA-q3mw-pvr8-9ggc  Medium    6.5% (93rd)     3.6           
+openjdk8                   8.181.13-r0  8.191.12-r0                           apk           CVE-2018-3169        High      4.4% (91st)     3.5           
+openjdk8-jre               8.181.13-r0  8.191.12-r0                           apk           CVE-2018-3169        High      4.4% (91st)     3.5           
+openjdk8-jre-base          8.181.13-r0  8.191.12-r0                           apk           CVE-2018-3169        High      4.4% (91st)     3.5           
+openjdk8-jre-lib           8.181.13-r0  8.191.12-r0                           apk           CVE-2018-3169        High      4.4% (91st)     3.5           
+tomcat-embed-core          9.0.55       *9.0.90, 10.1.25, 11.0.0-M21          java-archive  CVE-2024-34750       High      4.6% (92nd)     3.5           
+openjdk8                   8.181.13-r0  8.212.04-r0                           apk           CVE-2019-2602        High      4.4% (91st)     3.3           
+openjdk8-jre               8.181.13-r0  8.212.04-r0                           apk           CVE-2019-2602        High      4.4% (91st)     3.3           
+openjdk8-jre-base          8.181.13-r0  8.212.04-r0                           apk           CVE-2019-2602        High      4.4% (91st)     3.3           
+openjdk8-jre-lib           8.181.13-r0  8.212.04-r0                           apk           CVE-2019-2602        High      4.4% (91st)     3.3           
+busybox                    1.28.4-r2                                          apk           CVE-2019-5747        High      4.7% (92nd)     3.3           
+ssl_client                 1.28.4-r2                                          apk           CVE-2019-5747        High      4.7% (92nd)     3.3           
+sqlite-libs                3.24.0-r0    3.25.0-r4                             apk           CVE-2020-11655       High      4.3% (91st)     3.3           
+spring-webmvc              5.3.13       5.3.26                                java-archive  GHSA-7phw-cxx7-q9vq  Critical  3.5% (89th)     3.2           
+spring-web                 5.3.13       5.3.32                                java-archive  GHSA-ccgv-vj62-xf9h  High      4.0% (90th)     3.1           
+openjdk8                   8.181.13-r0  8.242.08-r0                           apk           CVE-2020-2604        High      4.0% (90th)     3.1           
+openjdk8-jre               8.181.13-r0  8.242.08-r0                           apk           CVE-2020-2604        High      4.0% (90th)     3.1           
+openjdk8-jre-base          8.181.13-r0  8.242.08-r0                           apk           CVE-2020-2604        High      4.0% (90th)     3.1           
+openjdk8-jre-lib           8.181.13-r0  8.242.08-r0                           apk           CVE-2020-2604        High      4.0% (90th)     3.1           
+tomcat-embed-core          9.0.55       9.0.81                                java-archive  GHSA-r6j3-px5g-cq3x  Medium    5.9% (93rd)     3.0           
+busybox                    1.28.4-r2                                          apk           CVE-2022-48174       Critical  3.2% (88th)     3.0           
+ssl_client                 1.28.4-r2                                          apk           CVE-2022-48174       Critical  3.2% (88th)     3.0           
+libpng                     1.6.34-r1    1.6.37-r0                             apk           CVE-2018-14550       High      3.5% (89th)     2.9           
+tomcat-embed-core          9.0.55       *9.0.108, 10.1.44, 11.0.10            java-archive  CVE-2025-48989       High      3.8% (90th)     2.9           
+tomcat-embed-core          9.0.55       9.0.108                               java-archive  GHSA-gqp3-2cvr-x8m3  High      3.8% (90th)     2.9           
+jackson-databind           2.13.0       2.13.4                                java-archive  GHSA-rgv9-q543-rqg4  High      3.6% (90th)     2.8           
+busybox                    1.28.4-r2                                          apk           CVE-2022-28391       High      3.5% (89th)     2.8           
+ssl_client                 1.28.4-r2                                          apk           CVE-2022-28391       High      3.5% (89th)     2.8           
+jackson-databind           2.13.0       2.13.4.2                              java-archive  GHSA-jjjh-jjxp-wpff  High      3.6% (90th)     2.7           
+openjdk8                   8.181.13-r0  8.201.08-r0                           apk           CVE-2018-11212       Medium    4.6% (92nd)     2.6           
+openjdk8-jre               8.181.13-r0  8.201.08-r0                           apk           CVE-2018-11212       Medium    4.6% (92nd)     2.6           
+openjdk8-jre-base          8.181.13-r0  8.201.08-r0                           apk           CVE-2018-11212       Medium    4.6% (92nd)     2.6           
+openjdk8-jre-lib           8.181.13-r0  8.201.08-r0                           apk           CVE-2018-11212       Medium    4.6% (92nd)     2.6           
+openjdk8                   8.181.13-r0  8.252.09-r0                           apk           CVE-2020-2805        High      3.3% (89th)     2.6           
+openjdk8-jre               8.181.13-r0  8.252.09-r0                           apk           CVE-2020-2805        High      3.3% (89th)     2.6           
+openjdk8-jre-base          8.181.13-r0  8.252.09-r0                           apk           CVE-2020-2805        High      3.3% (89th)     2.6           
+openjdk8-jre-lib           8.181.13-r0  8.252.09-r0                           apk           CVE-2020-2805        High      3.3% (89th)     2.6           
+tomcat-embed-core          9.0.55       9.0.83                                java-archive  GHSA-fccv-jmmp-qg76  High      3.5% (89th)     2.6           
+libtasn1                   4.13-r0                                            apk           CVE-2021-46848       Critical  2.8% (87th)     2.6           
+openjdk8                   8.181.13-r0  8.191.12-r0                           apk           CVE-2018-3183        Critical  2.8% (87th)     2.5           
+openjdk8-jre               8.181.13-r0  8.191.12-r0                           apk           CVE-2018-3183        Critical  2.8% (87th)     2.5           
+openjdk8-jre-base          8.181.13-r0  8.191.12-r0                           apk           CVE-2018-3183        Critical  2.8% (87th)     2.5           
+openjdk8-jre-lib           8.181.13-r0  8.191.12-r0                           apk           CVE-2018-3183        Critical  2.8% (87th)     2.5           
+openjdk8                   8.181.13-r0  8.191.12-r0                           apk           CVE-2018-13785       Medium    4.3% (91st)     2.5           
+openjdk8-jre               8.181.13-r0  8.191.12-r0                           apk           CVE-2018-13785       Medium    4.3% (91st)     2.5           
+openjdk8-jre-base          8.181.13-r0  8.191.12-r0                           apk           CVE-2018-13785       Medium    4.3% (91st)     2.5           
+openjdk8-jre-lib           8.181.13-r0  8.191.12-r0                           apk           CVE-2018-13785       Medium    4.3% (91st)     2.5           
+freetype                   2.9.1-r1                                           apk           CVE-2022-27404       Critical  2.8% (87th)     2.5           
+sqlite-libs                3.24.0-r0    3.25.3-r3                             apk           CVE-2019-19244       High      3.3% (88th)     2.5           
+musl                       1.1.19-r10   1.1.19-r11                            apk           CVE-2019-14697       Critical  2.5% (85th)     2.4           
+musl-utils                 1.1.19-r10   1.1.19-r11                            apk           CVE-2019-14697       Critical  2.5% (85th)     2.4           
+tomcat-embed-core          9.0.55       *9.0.105, 10.1.41, 11.0.7             java-archive  CVE-2025-46701       High      3.2% (88th)     2.4           
+freetype                   2.9.1-r1                                           apk           CVE-2022-27406       High      3.4% (89th)     2.3           
+snakeyaml                  1.29         1.31                                  java-archive  GHSA-3mc7-4q67-w48m  High      3.1% (88th)     2.3           
+libpng                     1.6.34-r1                                          apk           CVE-2018-13785       Medium    4.3% (91st)     2.3           
+openjdk8                   8.181.13-r0  8.222.10-r0                           apk           CVE-2019-2762        Medium    4.4% (91st)     2.2           
+openjdk8                   8.181.13-r0  8.222.10-r0                           apk           CVE-2019-2769        Medium    4.4% (91st)     2.2           
+openjdk8-jre               8.181.13-r0  8.222.10-r0                           apk           CVE-2019-2762        Medium    4.4% (91st)     2.2           
+openjdk8-jre               8.181.13-r0  8.222.10-r0                           apk           CVE-2019-2769        Medium    4.4% (91st)     2.2           
+openjdk8-jre-base          8.181.13-r0  8.222.10-r0                           apk           CVE-2019-2762        Medium    4.4% (91st)     2.2           
+openjdk8-jre-base          8.181.13-r0  8.222.10-r0                           apk           CVE-2019-2769        Medium    4.4% (91st)     2.2           
+openjdk8-jre-lib           8.181.13-r0  8.222.10-r0                           apk           CVE-2019-2762        Medium    4.4% (91st)     2.2           
+openjdk8-jre-lib           8.181.13-r0  8.222.10-r0                           apk           CVE-2019-2769        Medium    4.4% (91st)     2.2           
+busybox                    1.28.4-r2                                          apk           CVE-2021-42380       High      3.1% (88th)     2.2           
+ssl_client                 1.28.4-r2                                          apk           CVE-2021-42380       High      3.1% (88th)     2.2           
+sqlite-libs                3.24.0-r0    3.25.3-r2                             apk           CVE-2019-16168       Medium    3.8% (90th)     2.2           
+openjdk8                   8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2949        Medium    3.6% (89th)     2.1           
+openjdk8-jre               8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2949        Medium    3.6% (89th)     2.1           
+openjdk8-jre-base          8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2949        Medium    3.6% (89th)     2.1           
+openjdk8-jre-lib           8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2949        Medium    3.6% (89th)     2.1           
+tomcat-embed-core          9.0.55       *9.0.101, 10.1.37, 11.0.5             java-archive  CVE-2026-55957       High      2.9% (87th)     2.1           
+tomcat-embed-core          9.0.55       9.0.101                               java-archive  GHSA-7895-gffq-w6jq  High      2.9% (87th)     2.1           
+libjpeg-turbo              1.5.3-r3                                           apk           CVE-2020-17541       High      2.8% (86th)     2.1           
+openjdk8                   8.181.13-r0  8.252.09-r0                           apk           CVE-2020-2830        Medium    4.0% (90th)     2.1           
+openjdk8-jre               8.181.13-r0  8.252.09-r0                           apk           CVE-2020-2830        Medium    4.0% (90th)     2.1           
+openjdk8-jre-base          8.181.13-r0  8.252.09-r0                           apk           CVE-2020-2830        Medium    4.0% (90th)     2.1           
+openjdk8-jre-lib           8.181.13-r0  8.252.09-r0                           apk           CVE-2020-2830        Medium    4.0% (90th)     2.1           
+openjdk8                   8.181.13-r0  8.252.09-r0                           apk           CVE-2020-2781        Medium    4.0% (90th)     2.1           
+openjdk8-jre               8.181.13-r0  8.252.09-r0                           apk           CVE-2020-2781        Medium    4.0% (90th)     2.1           
+openjdk8-jre-base          8.181.13-r0  8.252.09-r0                           apk           CVE-2020-2781        Medium    4.0% (90th)     2.1           
+openjdk8-jre-lib           8.181.13-r0  8.252.09-r0                           apk           CVE-2020-2781        Medium    4.0% (90th)     2.1           
+tomcat-embed-core          9.0.55       9.0.69                                java-archive  GHSA-rq2w-37h9-vg94  High      2.7% (86th)     2.0           
+busybox                    1.28.4-r2                                          apk           CVE-2021-42379       High      2.8% (87th)     2.0           
+busybox                    1.28.4-r2                                          apk           CVE-2021-42381       High      2.8% (87th)     2.0           
+busybox                    1.28.4-r2                                          apk           CVE-2021-42385       High      2.8% (87th)     2.0           
+ssl_client                 1.28.4-r2                                          apk           CVE-2021-42379       High      2.8% (87th)     2.0           
+ssl_client                 1.28.4-r2                                          apk           CVE-2021-42381       High      2.8% (87th)     2.0           
+ssl_client                 1.28.4-r2                                          apk           CVE-2021-42385       High      2.8% (87th)     2.0           
+spring-web                 5.3.13       5.3.33                                java-archive  GHSA-hgjh-9rj2-g67j  High      2.6% (85th)     2.0           
+busybox                    1.28.4-r2                                          apk           CVE-2021-42378       High      2.8% (86th)     2.0           
+busybox                    1.28.4-r2                                          apk           CVE-2021-42382       High      2.8% (86th)     2.0           
+busybox                    1.28.4-r2                                          apk           CVE-2021-42384       High      2.8% (86th)     2.0           
+busybox                    1.28.4-r2                                          apk           CVE-2021-42386       High      2.8% (86th)     2.0           
+ssl_client                 1.28.4-r2                                          apk           CVE-2021-42378       High      2.8% (86th)     2.0           
+ssl_client                 1.28.4-r2                                          apk           CVE-2021-42382       High      2.8% (86th)     2.0           
+ssl_client                 1.28.4-r2                                          apk           CVE-2021-42384       High      2.8% (86th)     2.0           
+ssl_client                 1.28.4-r2                                          apk           CVE-2021-42386       High      2.8% (86th)     2.0           
+freetype                   2.9.1-r1                                           apk           CVE-2022-27405       High      2.9% (87th)     2.0           
+tomcat-embed-core          9.0.55       *9.0.106, 10.1.42, 11.0.8             java-archive  CVE-2025-49125       High      2.6% (86th)     2.0           
+openjdk8                   8.181.13-r0  8.242.08-r0                           apk           CVE-2020-2601        Medium    3.3% (89th)     2.0           
+openjdk8-jre               8.181.13-r0  8.242.08-r0                           apk           CVE-2020-2601        Medium    3.3% (89th)     2.0           
+openjdk8-jre-base          8.181.13-r0  8.242.08-r0                           apk           CVE-2020-2601        Medium    3.3% (89th)     2.0           
+openjdk8-jre-lib           8.181.13-r0  8.242.08-r0                           apk           CVE-2020-2601        Medium    3.3% (89th)     2.0           
+openjdk8                   8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2989        Medium    3.2% (88th)     1.9           
+openjdk8-jre               8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2989        Medium    3.2% (88th)     1.9           
+openjdk8-jre-base          8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2989        Medium    3.2% (88th)     1.9           
+openjdk8-jre-lib           8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2989        Medium    3.2% (88th)     1.9           
+libjpeg-turbo              1.5.3-r3     1.5.3-r6                              apk           CVE-2019-2201        High      2.5% (85th)     1.9           
+openjdk8                   8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14621       Medium    3.6% (90th)     1.8           
+openjdk8-jre               8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14621       Medium    3.6% (90th)     1.8           
+openjdk8-jre-base          8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14621       Medium    3.6% (90th)     1.8           
+openjdk8-jre-lib           8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14621       Medium    3.6% (90th)     1.8           
+openjdk8                   8.181.13-r0  8.191.12-r0                           apk           CVE-2018-3180        Medium    3.4% (89th)     1.8           
+openjdk8-jre               8.181.13-r0  8.191.12-r0                           apk           CVE-2018-3180        Medium    3.4% (89th)     1.8           
+openjdk8-jre-base          8.181.13-r0  8.191.12-r0                           apk           CVE-2018-3180        Medium    3.4% (89th)     1.8           
+openjdk8-jre-lib           8.181.13-r0  8.191.12-r0                           apk           CVE-2018-3180        Medium    3.4% (89th)     1.8           
+libpng                     1.6.34-r1    1.6.37-r0                             apk           CVE-2018-14048       Medium    3.1% (88th)     1.8           
+libjpeg-turbo              1.5.3-r3     1.5.3-r5                              apk           CVE-2018-14498       Medium    3.1% (88th)     1.8           
+tomcat-embed-core          9.0.55       *9.0.107, 10.1.43, 11.0.9             java-archive  CVE-2025-52520       High      2.4% (84th)     1.8           
+tomcat-embed-core          9.0.55       9.0.107                               java-archive  GHSA-wr62-c79q-cv37  High      2.4% (84th)     1.8           
+tomcat-embed-core          9.0.55       *9.0.107, 10.1.43, 11.0.9             java-archive  CVE-2025-53506       High      2.3% (83rd)     1.7           
+tomcat-embed-core          9.0.55       9.0.107                               java-archive  GHSA-25xr-qj8w-c4vf  High      2.3% (83rd)     1.7           
+snakeyaml                  1.29         1.32                                  java-archive  GHSA-9w3m-gqgf-c4p9  Medium    2.9% (87th)     1.6           
+tomcat-embed-core          9.0.55       *9.0.118, 10.1.55, 11.0.22            java-archive  CVE-2026-41293       Critical  1.7% (78th)     1.6           
+tomcat-embed-core          9.0.55       9.0.118                               java-archive  GHSA-r29c-68gh-xp6x  Critical  1.7% (78th)     1.6           
+openjdk8                   8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2975        Medium    3.3% (89th)     1.6           
+openjdk8-jre               8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2975        Medium    3.3% (89th)     1.6           
+openjdk8-jre-base          8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2975        Medium    3.3% (89th)     1.6           
+openjdk8-jre-lib           8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2975        Medium    3.3% (89th)     1.6           
+openjdk8                   8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14578       Medium    3.5% (89th)     1.6           
+openjdk8                   8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14579       Medium    3.5% (89th)     1.6           
+openjdk8-jre               8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14578       Medium    3.5% (89th)     1.6           
+openjdk8-jre               8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14579       Medium    3.5% (89th)     1.6           
+openjdk8-jre-base          8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14578       Medium    3.5% (89th)     1.6           
+openjdk8-jre-base          8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14579       Medium    3.5% (89th)     1.6           
+openjdk8-jre-lib           8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14578       Medium    3.5% (89th)     1.6           
+openjdk8-jre-lib           8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14579       Medium    3.5% (89th)     1.6           
+openjdk8                   8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14583       Medium    3.1% (88th)     1.6           
+openjdk8-jre               8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14583       Medium    3.1% (88th)     1.6           
+openjdk8-jre-base          8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14583       Medium    3.1% (88th)     1.6           
+openjdk8-jre-lib           8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14583       Medium    3.1% (88th)     1.6           
+openjdk8                   8.181.13-r0  8.191.12-r0                           apk           CVE-2018-3139        Low       5.1% (92nd)     1.6           
+openjdk8-jre               8.181.13-r0  8.191.12-r0                           apk           CVE-2018-3139        Low       5.1% (92nd)     1.6           
+openjdk8-jre-base          8.181.13-r0  8.191.12-r0                           apk           CVE-2018-3139        Low       5.1% (92nd)     1.6           
+openjdk8-jre-lib           8.181.13-r0  8.191.12-r0                           apk           CVE-2018-3139        Low       5.1% (92nd)     1.6           
+openjdk8                   8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14779       Medium    3.2% (88th)     1.5           
+openjdk8-jre               8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14779       Medium    3.2% (88th)     1.5           
+openjdk8-jre-base          8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14779       Medium    3.2% (88th)     1.5           
+openjdk8-jre-lib           8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14779       Medium    3.2% (88th)     1.5           
+sqlite-libs                3.24.0-r0    3.25.3-r3                             apk           CVE-2019-19242       Medium    2.7% (86th)     1.5           
+tomcat-embed-core          9.0.55       9.0.106                               java-archive  GHSA-wc4r-xq3c-5cf3  Medium    2.6% (86th)     1.5           
+spring-beans               5.3.13       5.3.20                                java-archive  GHSA-hh26-6xwr-ggv7  High      2.0% (81st)     1.5           
+openjdk8                   8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14593       Medium    3.1% (88th)     1.5           
+openjdk8-jre               8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14593       Medium    3.1% (88th)     1.5           
+openjdk8-jre-base          8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14593       Medium    3.1% (88th)     1.5           
+openjdk8-jre-lib           8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14593       Medium    3.1% (88th)     1.5           
+openjdk8                   8.181.13-r0  8.191.12-r0                           apk           CVE-2018-3136        Low       4.5% (91st)     1.4           
+openjdk8-jre               8.181.13-r0  8.191.12-r0                           apk           CVE-2018-3136        Low       4.5% (91st)     1.4           
+openjdk8-jre-base          8.181.13-r0  8.191.12-r0                           apk           CVE-2018-3136        Low       4.5% (91st)     1.4           
+openjdk8-jre-lib           8.181.13-r0  8.191.12-r0                           apk           CVE-2018-3136        Low       4.5% (91st)     1.4           
+openjdk8                   8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2958        Medium    2.6% (86th)     1.4           
+openjdk8-jre               8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2958        Medium    2.6% (86th)     1.4           
+openjdk8-jre-base          8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2958        Medium    2.6% (86th)     1.4           
+openjdk8-jre-lib           8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2958        Medium    2.6% (86th)     1.4           
+openjdk8                   8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14803       Medium    2.8% (86th)     1.4           
+openjdk8-jre               8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14803       Medium    2.8% (86th)     1.4           
+openjdk8-jre-base          8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14803       Medium    2.8% (86th)     1.4           
+openjdk8-jre-lib           8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14803       Medium    2.8% (86th)     1.4           
+tomcat-embed-core          9.0.55       9.0.107                               java-archive  GHSA-4j3c-42xv-3f84  Medium    2.3% (84th)     1.4           
+tomcat-embed-core          9.0.55       9.0.68                                java-archive  GHSA-p22x-g9px-3945  High      1.8% (79th)     1.3           
+snakeyaml                  1.29         1.31                                  java-archive  GHSA-c4r9-r8fh-9vj2  Medium    2.3% (84th)     1.3           
+openjdk8                   8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14556       Medium    2.5% (85th)     1.3           
+openjdk8-jre               8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14556       Medium    2.5% (85th)     1.3           
+openjdk8-jre-base          8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14556       Medium    2.5% (85th)     1.3           
+openjdk8-jre-lib           8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14556       Medium    2.5% (85th)     1.3           
+tomcat-embed-core          9.0.55       9.0.90                                java-archive  GHSA-7jqf-v358-p8g7  High      1.7% (78th)     1.3           
+tomcat-embed-websocket     9.0.55       8.5.99, *9.0.86, 10.1.19, 11.0.0-M17  java-archive  CVE-2024-23672       Medium    2.3% (84th)     1.3           
+tomcat-embed-websocket     9.0.55       9.0.86                                java-archive  GHSA-v682-8vv8-vpwr  Medium    2.3% (84th)     1.3           
+spring-webmvc              5.3.13                                             java-archive  GHSA-r936-gwx5-v52f  Medium    2.4% (84th)     1.3           
+tomcat-embed-core          9.0.55       9.0.81                                java-archive  GHSA-g8pj-r55q-5c2v  Medium    2.5% (85th)     1.3           
+openjdk8                   8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14577       Medium    2.8% (86th)     1.3           
+openjdk8-jre               8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14577       Medium    2.8% (86th)     1.3           
+openjdk8-jre-base          8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14577       Medium    2.8% (86th)     1.3           
+openjdk8-jre-lib           8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14577       Medium    2.8% (86th)     1.3           
+tomcat-embed-core          9.0.55       *9.0.118, 10.1.55, 11.0.22            java-archive  CVE-2026-43512       Critical  1.4% (72nd)     1.3           
+tomcat-embed-core          9.0.55       9.0.118                               java-archive  GHSA-h6fc-48rj-7qqh  Critical  1.4% (72nd)     1.3           
+openjdk8                   8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2999        Medium    2.6% (86th)     1.3           
+openjdk8-jre               8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2999        Medium    2.6% (86th)     1.3           
+openjdk8-jre-base          8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2999        Medium    2.6% (86th)     1.3           
+openjdk8-jre-lib           8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2999        Medium    2.6% (86th)     1.3           
+openjdk8                   8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14581       Medium    2.7% (86th)     1.3           
+openjdk8-jre               8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14581       Medium    2.7% (86th)     1.3           
+openjdk8-jre-base          8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14581       Medium    2.7% (86th)     1.3           
+openjdk8-jre-lib           8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14581       Medium    2.7% (86th)     1.3           
+openjdk8                   8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2981        Low       3.7% (90th)     1.3           
+openjdk8                   8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2983        Low       3.7% (90th)     1.3           
+openjdk8-jre               8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2981        Low       3.7% (90th)     1.3           
+openjdk8-jre               8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2983        Low       3.7% (90th)     1.3           
+openjdk8-jre-base          8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2981        Low       3.7% (90th)     1.3           
+openjdk8-jre-base          8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2983        Low       3.7% (90th)     1.3           
+openjdk8-jre-lib           8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2981        Low       3.7% (90th)     1.3           
+openjdk8-jre-lib           8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2983        Low       3.7% (90th)     1.3           
+openjdk8                   8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2973        Low       3.7% (90th)     1.2           
+openjdk8-jre               8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2973        Low       3.7% (90th)     1.2           
+openjdk8-jre-base          8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2973        Low       3.7% (90th)     1.2           
+openjdk8-jre-lib           8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2973        Low       3.7% (90th)     1.2           
+snakeyaml                  1.29         1.31                                  java-archive  GHSA-98wm-3w3q-mw94  Medium    2.2% (82nd)     1.2           
+sqlite-libs                3.24.0-r0                                          apk           CVE-2026-119586      High      1.6% (76th)     1.2           
+openjdk8                   8.181.13-r0  8.242.08-r0                           apk           CVE-2020-2593        Medium    2.4% (84th)     1.2           
+openjdk8-jre               8.181.13-r0  8.242.08-r0                           apk           CVE-2020-2593        Medium    2.4% (84th)     1.2           
+openjdk8-jre-base          8.181.13-r0  8.242.08-r0                           apk           CVE-2020-2593        Medium    2.4% (84th)     1.2           
+openjdk8-jre-lib           8.181.13-r0  8.242.08-r0                           apk           CVE-2020-2593        Medium    2.4% (84th)     1.2           
+openjdk8                   8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2962        Low       3.5% (89th)     1.2           
+openjdk8                   8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2987        Low       3.5% (89th)     1.2           
+openjdk8-jre               8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2962        Low       3.5% (89th)     1.2           
+openjdk8-jre               8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2987        Low       3.5% (89th)     1.2           
+openjdk8-jre-base          8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2962        Low       3.5% (89th)     1.2           
+openjdk8-jre-base          8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2987        Low       3.5% (89th)     1.2           
+openjdk8-jre-lib           8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2962        Low       3.5% (89th)     1.2           
+openjdk8-jre-lib           8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2987        Low       3.5% (89th)     1.2           
+openjdk8                   8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2964        Low       3.5% (89th)     1.2           
+openjdk8-jre               8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2964        Low       3.5% (89th)     1.2           
+openjdk8-jre-base          8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2964        Low       3.5% (89th)     1.2           
+openjdk8-jre-lib           8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2964        Low       3.5% (89th)     1.2           
+openjdk8                   8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2992        Low       3.5% (89th)     1.2           
+openjdk8-jre               8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2992        Low       3.5% (89th)     1.2           
+openjdk8-jre-base          8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2992        Low       3.5% (89th)     1.2           
+openjdk8-jre-lib           8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2992        Low       3.5% (89th)     1.2           
+openjdk8                   8.181.13-r0  8.252.09-r0                           apk           CVE-2020-2800        Medium    2.3% (84th)     1.1           
+openjdk8-jre               8.181.13-r0  8.252.09-r0                           apk           CVE-2020-2800        Medium    2.3% (84th)     1.1           
+openjdk8-jre-base          8.181.13-r0  8.252.09-r0                           apk           CVE-2020-2800        Medium    2.3% (84th)     1.1           
+openjdk8-jre-lib           8.181.13-r0  8.252.09-r0                           apk           CVE-2020-2800        Medium    2.3% (84th)     1.1           
+openjdk8                   8.181.13-r0  8.252.09-r0                           apk           CVE-2020-2756        Low       3.4% (89th)     1.1           
+openjdk8                   8.181.13-r0  8.252.09-r0                           apk           CVE-2020-2757        Low       3.4% (89th)     1.1           
+openjdk8-jre               8.181.13-r0  8.252.09-r0                           apk           CVE-2020-2756        Low       3.4% (89th)     1.1           
+openjdk8-jre               8.181.13-r0  8.252.09-r0                           apk           CVE-2020-2757        Low       3.4% (89th)     1.1           
+openjdk8-jre-base          8.181.13-r0  8.252.09-r0                           apk           CVE-2020-2756        Low       3.4% (89th)     1.1           
+openjdk8-jre-base          8.181.13-r0  8.252.09-r0                           apk           CVE-2020-2757        Low       3.4% (89th)     1.1           
+openjdk8-jre-lib           8.181.13-r0  8.252.09-r0                           apk           CVE-2020-2756        Low       3.4% (89th)     1.1           
+openjdk8-jre-lib           8.181.13-r0  8.252.09-r0                           apk           CVE-2020-2757        Low       3.4% (89th)     1.1           
+openjdk8                   8.181.13-r0  8.242.08-r0                           apk           CVE-2020-2659        Low       3.4% (89th)     1.1           
+openjdk8-jre               8.181.13-r0  8.242.08-r0                           apk           CVE-2020-2659        Low       3.4% (89th)     1.1           
+openjdk8-jre-base          8.181.13-r0  8.242.08-r0                           apk           CVE-2020-2659        Low       3.4% (89th)     1.1           
+openjdk8-jre-lib           8.181.13-r0  8.242.08-r0                           apk           CVE-2020-2659        Low       3.4% (89th)     1.1           
+openjdk8                   8.181.13-r0  8.222.10-r0                           apk           CVE-2019-2842        Low       3.4% (89th)     1.1           
+openjdk8-jre               8.181.13-r0  8.222.10-r0                           apk           CVE-2019-2842        Low       3.4% (89th)     1.1           
+openjdk8-jre-base          8.181.13-r0  8.222.10-r0                           apk           CVE-2019-2842        Low       3.4% (89th)     1.1           
+openjdk8-jre-lib           8.181.13-r0  8.222.10-r0                           apk           CVE-2019-2842        Low       3.4% (89th)     1.1           
+tomcat-embed-core          9.0.55       *9.0.118, 10.1.55, 11.0.22            java-archive  CVE-2026-43515       Critical  1.2% (70th)     1.1           
+tomcat-embed-core          9.0.55       9.0.118                               java-archive  GHSA-5m62-pw8w-7w9f  Critical  1.2% (70th)     1.1           
+openjdk8                   8.181.13-r0  8.222.10-r0                           apk           CVE-2019-2816        Medium    2.3% (83rd)     1.1           
+openjdk8-jre               8.181.13-r0  8.222.10-r0                           apk           CVE-2019-2816        Medium    2.3% (83rd)     1.1           
+openjdk8-jre-base          8.181.13-r0  8.222.10-r0                           apk           CVE-2019-2816        Medium    2.3% (83rd)     1.1           
+openjdk8-jre-lib           8.181.13-r0  8.222.10-r0                           apk           CVE-2019-2816        Medium    2.3% (83rd)     1.1           
+openjdk8                   8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2978        Low       3.3% (88th)     1.1           
+openjdk8                   8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2988        Low       3.3% (88th)     1.1           
+openjdk8-jre               8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2978        Low       3.3% (88th)     1.1           
+openjdk8-jre               8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2988        Low       3.3% (88th)     1.1           
+openjdk8-jre-base          8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2978        Low       3.3% (88th)     1.1           
+openjdk8-jre-base          8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2988        Low       3.3% (88th)     1.1           
+openjdk8-jre-lib           8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2978        Low       3.3% (88th)     1.1           
+openjdk8-jre-lib           8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2988        Low       3.3% (88th)     1.1           
+snakeyaml                  1.29         1.32                                  java-archive  GHSA-w37g-rhq8-7m4j  Medium    1.9% (80th)     1.1           
+openjdk8                   8.181.13-r0  8.242.08-r0                           apk           CVE-2020-2583        Low       3.2% (88th)     1.1           
+openjdk8-jre               8.181.13-r0  8.242.08-r0                           apk           CVE-2020-2583        Low       3.2% (88th)     1.1           
+openjdk8-jre-base          8.181.13-r0  8.242.08-r0                           apk           CVE-2020-2583        Low       3.2% (88th)     1.1           
+openjdk8-jre-lib           8.181.13-r0  8.242.08-r0                           apk           CVE-2020-2583        Low       3.2% (88th)     1.1           
+openjdk8                   8.181.13-r0  8.252.09-r0                           apk           CVE-2020-2754        Low       3.2% (88th)     1.1           
+openjdk8-jre               8.181.13-r0  8.252.09-r0                           apk           CVE-2020-2754        Low       3.2% (88th)     1.1           
+openjdk8-jre-base          8.181.13-r0  8.252.09-r0                           apk           CVE-2020-2754        Low       3.2% (88th)     1.1           
+openjdk8-jre-lib           8.181.13-r0  8.252.09-r0                           apk           CVE-2020-2754        Low       3.2% (88th)     1.1           
+openjdk8                   8.181.13-r0  8.242.08-r0                           apk           CVE-2020-2654        Low       3.2% (88th)     1.1           
+openjdk8-jre               8.181.13-r0  8.242.08-r0                           apk           CVE-2020-2654        Low       3.2% (88th)     1.1           
+openjdk8-jre-base          8.181.13-r0  8.242.08-r0                           apk           CVE-2020-2654        Low       3.2% (88th)     1.1           
+openjdk8-jre-lib           8.181.13-r0  8.242.08-r0                           apk           CVE-2020-2654        Low       3.2% (88th)     1.1           
+openjdk8                   8.181.13-r0  8.252.09-r0                           apk           CVE-2020-2755        Low       3.2% (88th)     1.1           
+openjdk8-jre               8.181.13-r0  8.252.09-r0                           apk           CVE-2020-2755        Low       3.2% (88th)     1.1           
+openjdk8-jre-base          8.181.13-r0  8.252.09-r0                           apk           CVE-2020-2755        Low       3.2% (88th)     1.1           
+openjdk8-jre-lib           8.181.13-r0  8.252.09-r0                           apk           CVE-2020-2755        Low       3.2% (88th)     1.1           
+openjdk8                   8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2894        Low       3.1% (88th)     1.1           
+openjdk8-jre               8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2894        Low       3.1% (88th)     1.1           
+openjdk8-jre-base          8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2894        Low       3.1% (88th)     1.1           
+openjdk8-jre-lib           8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2894        Low       3.1% (88th)     1.1           
+openjdk8                   8.181.13-r0  8.252.09-r0                           apk           CVE-2020-2773        Low       3.1% (88th)     1.0           
+openjdk8-jre               8.181.13-r0  8.252.09-r0                           apk           CVE-2020-2773        Low       3.1% (88th)     1.0           
+openjdk8-jre-base          8.181.13-r0  8.252.09-r0                           apk           CVE-2020-2773        Low       3.1% (88th)     1.0           
+openjdk8-jre-lib           8.181.13-r0  8.252.09-r0                           apk           CVE-2020-2773        Low       3.1% (88th)     1.0           
+libtasn1                   4.13-r0      4.14-r0                               apk           CVE-2018-1000654     Medium    2.0% (81st)     1.0           
+openjdk8                   8.181.13-r0  8.201.08-r0                           apk           CVE-2019-2422        Low       3.4% (89th)     1.0           
+openjdk8-jre               8.181.13-r0  8.201.08-r0                           apk           CVE-2019-2422        Low       3.4% (89th)     1.0           
+openjdk8-jre-base          8.181.13-r0  8.201.08-r0                           apk           CVE-2019-2422        Low       3.4% (89th)     1.0           
+openjdk8-jre-lib           8.181.13-r0  8.201.08-r0                           apk           CVE-2019-2422        Low       3.4% (89th)     1.0           
+tomcat-embed-websocket     9.0.55       *9.0.122, 10.1.60, 11.0.26            java-archive  CVE-2026-76183       Critical  1.1% (66th)     1.0           
+tomcat-embed-core          9.0.55       *9.0.98, 10.1.34, 11.0.2              java-archive  CVE-2024-54677       Medium    1.9% (81st)     1.0           
+openjdk8                   8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2945        Low       3.3% (88th)     1.0           
+openjdk8-jre               8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2945        Low       3.3% (88th)     1.0           
+openjdk8-jre-base          8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2945        Low       3.3% (88th)     1.0           
+openjdk8-jre-lib           8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2945        Low       3.3% (88th)     1.0           
+sqlite-libs                3.24.0-r0                                          apk           CVE-2023-7104        High      1.5% (74th)     1.0           
+openjdk8                   8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14792       Medium    1.8% (79th)     1.0           
+openjdk8-jre               8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14792       Medium    1.8% (79th)     1.0           
+openjdk8-jre-base          8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14792       Medium    1.8% (79th)     1.0           
+openjdk8-jre-lib           8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14792       Medium    1.8% (79th)     1.0           
+openjdk8                   8.181.13-r0  8.242.08-r0                           apk           CVE-2020-2590        Low       2.8% (87th)     0.9           
+openjdk8-jre               8.181.13-r0  8.242.08-r0                           apk           CVE-2020-2590        Low       2.8% (87th)     0.9           
+openjdk8-jre-base          8.181.13-r0  8.242.08-r0                           apk           CVE-2020-2590        Low       2.8% (87th)     0.9           
+openjdk8-jre-lib           8.181.13-r0  8.242.08-r0                           apk           CVE-2020-2590        Low       2.8% (87th)     0.9           
+spring-web                 5.3.13       5.3.34                                java-archive  GHSA-2wrp-6fg6-hmc5  High      1.2% (69th)     0.9           
+openjdk8                   8.181.13-r0  8.191.12-r0                           apk           CVE-2018-16435       Medium    1.7% (78th)     0.9           
+openjdk8-jre               8.181.13-r0  8.191.12-r0                           apk           CVE-2018-16435       Medium    1.7% (78th)     0.9           
+openjdk8-jre-base          8.181.13-r0  8.191.12-r0                           apk           CVE-2018-16435       Medium    1.7% (78th)     0.9           
+openjdk8-jre-lib           8.181.13-r0  8.191.12-r0                           apk           CVE-2018-16435       Medium    1.7% (78th)     0.9           
+tomcat-embed-core          9.0.55       *9.0.119, 10.1.56, 11.0.23            java-archive  CVE-2026-55956       Medium    1.5% (75th)     0.9           
+tomcat-embed-core          9.0.55       9.0.119                               java-archive  GHSA-5v3h-fjv2-54fg  Medium    1.5% (75th)     0.9           
+openjdk8                   8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14781       Medium    1.9% (80th)     0.9           
+openjdk8-jre               8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14781       Medium    1.9% (80th)     0.9           
+openjdk8-jre-base          8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14781       Medium    1.9% (80th)     0.9           
+openjdk8-jre-lib           8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14781       Medium    1.9% (80th)     0.9           
+jackson-databind           2.13.0       2.18.8                                java-archive  GHSA-rmj7-2vxq-3g9f  High      1.1% (67th)     0.9           
+openjdk8                   8.181.13-r0  8.201.08-r0                           apk           CVE-2019-2426        Low       2.6% (85th)     0.9           
+openjdk8-jre               8.181.13-r0  8.201.08-r0                           apk           CVE-2019-2426        Low       2.6% (85th)     0.9           
+openjdk8-jre-base          8.181.13-r0  8.201.08-r0                           apk           CVE-2019-2426        Low       2.6% (85th)     0.9           
+openjdk8-jre-lib           8.181.13-r0  8.201.08-r0                           apk           CVE-2019-2426        Low       2.6% (85th)     0.9           
+openjdk8                   8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14782       Medium    1.8% (79th)     0.9           
+openjdk8-jre               8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14782       Medium    1.8% (79th)     0.9           
+openjdk8-jre-base          8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14782       Medium    1.8% (79th)     0.9           
+openjdk8-jre-lib           8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14782       Medium    1.8% (79th)     0.9           
+libpng                     1.6.34-r1                                          apk           CVE-2026-25646       High      1.1% (67th)     0.9           
+jackson-databind           2.13.0       2.13.1                                java-archive  GHSA-3x8x-79m2-3w2w  High      1.1% (67th)     0.8           
+spring-expression          5.3.13       5.3.27                                java-archive  GHSA-wxqc-pxw9-g2p8  High      1.1% (67th)     0.8           
+openjdk8                   8.181.13-r0  8.222.10-r0                           apk           CVE-2019-2786        Low       2.6% (86th)     0.8           
+openjdk8-jre               8.181.13-r0  8.222.10-r0                           apk           CVE-2019-2786        Low       2.6% (86th)     0.8           
+openjdk8-jre-base          8.181.13-r0  8.222.10-r0                           apk           CVE-2019-2786        Low       2.6% (86th)     0.8           
+openjdk8-jre-lib           8.181.13-r0  8.222.10-r0                           apk           CVE-2019-2786        Low       2.6% (86th)     0.8           
+jackson-databind           2.13.0       2.18.8                                java-archive  GHSA-j3rv-43j4-c7qm  High      1.1% (66th)     0.8           
+openjdk8                   8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14797       Medium    1.8% (79th)     0.8           
+openjdk8-jre               8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14797       Medium    1.8% (79th)     0.8           
+openjdk8-jre-base          8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14797       Medium    1.8% (79th)     0.8           
+openjdk8-jre-lib           8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14797       Medium    1.8% (79th)     0.8           
+openjdk8                   8.181.13-r0  8.222.10-r0                           apk           CVE-2019-2766        Low       2.7% (86th)     0.8           
+openjdk8-jre               8.181.13-r0  8.222.10-r0                           apk           CVE-2019-2766        Low       2.7% (86th)     0.8           
+openjdk8-jre-base          8.181.13-r0  8.222.10-r0                           apk           CVE-2019-2766        Low       2.7% (86th)     0.8           
+openjdk8-jre-lib           8.181.13-r0  8.222.10-r0                           apk           CVE-2019-2766        Low       2.7% (86th)     0.8           
+libpng                     1.6.34-r1                                          apk           CVE-2026-33416       High      1.1% (65th)     0.8           
+tomcat-embed-core          9.0.55       9.0.105                               java-archive  GHSA-h2fw-rfh5-95r3  Low       3.2% (88th)     0.8           
+krb5-libs                  1.15.3-r0    1.15.4-r0                             apk           CVE-2018-20217       Medium    1.4% (73rd)     0.7           
+tomcat-embed-core          9.0.55       *9.0.121, 10.1.58, 11.0.25            java-archive  CVE-2026-65905       Critical  0.8% (56th)     0.7           
+tomcat-embed-core          9.0.55       9.0.121                               java-archive  GHSA-9xv2-5v5q-p794  Critical  0.8% (56th)     0.7           
+snakeyaml                  1.29         1.31                                  java-archive  GHSA-hhhw-99gj-p3c3  Medium    1.3% (72nd)     0.7           
+openjdk8                   8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2933        Low       2.3% (84th)     0.7           
+openjdk8-jre               8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2933        Low       2.3% (84th)     0.7           
+openjdk8-jre-base          8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2933        Low       2.3% (84th)     0.7           
+openjdk8-jre-lib           8.181.13-r0  8.232.09-r0                           apk           CVE-2019-2933        Low       2.3% (84th)     0.7           
+log4j-core                 2.14.1       2.25.4                                java-archive  GHSA-3pxv-7cmr-fjr4  Medium    1.2% (68th)     0.7           
+tomcat-embed-core          9.0.55       *9.0.110, 10.1.47, 11.0.12            java-archive  CVE-2025-61795       Medium    1.3% (72nd)     0.7           
+spring-boot-autoconfigure  2.6.1        2.6.15                                java-archive  GHSA-xf96-w227-r7c4  High      0.9% (61st)     0.7           
+tomcat-embed-core          9.0.55       *9.0.118, 10.1.55, 11.0.22            java-archive  CVE-2026-41284       High      0.9% (60th)     0.7           
+tomcat-embed-core          9.0.55       9.0.118                               java-archive  GHSA-gx5v-xp9w-j4cg  High      0.9% (60th)     0.7           
+jackson-core               2.13.0       2.15.0                                java-archive  GHSA-h46c-h94j-95f3  High      0.8% (58th)     0.7           
+libcom_err                 1.44.2-r0    1.44.2-r2                             apk           CVE-2019-5188        Medium    1.1% (66th)     0.6           
+openjdk8                   8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14798       Low       2.2% (83rd)     0.6           
+openjdk8-jre               8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14798       Low       2.2% (83rd)     0.6           
+openjdk8-jre-base          8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14798       Low       2.2% (83rd)     0.6           
+openjdk8-jre-lib           8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14798       Low       2.2% (83rd)     0.6           
+tomcat-embed-core          9.0.55       *9.0.121, 10.1.58, 11.0.25            java-archive  CVE-2026-65182       Critical  0.7% (53rd)     0.6           
+tomcat-embed-core          9.0.55       9.0.121                               java-archive  GHSA-gcx9-497g-6cp6  Critical  0.7% (53rd)     0.6           
+tomcat-embed-core          9.0.55       *9.0.121, 10.1.58, 11.0.25            java-archive  CVE-2026-68525       Critical  0.7% (53rd)     0.6           
+tomcat-embed-core          9.0.55       9.0.121                               java-archive  GHSA-h3x4-894j-xpx5  Critical  0.7% (53rd)     0.6           
+tomcat-embed-core          9.0.55       *9.0.116, 10.1.53, 11.0.20            java-archive  CVE-2026-24880       High      0.8% (57th)     0.6           
+tomcat-embed-core          9.0.55       9.0.116                               java-archive  GHSA-563x-q5rq-57qp  High      0.8% (57th)     0.6           
+tomcat-embed-core          9.0.55       *9.0.121, 10.1.58, 11.0.25            java-archive  CVE-2026-68763       High      0.8% (57th)     0.6           
+openjdk8                   8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14796       Low       2.0% (81st)     0.6           
+openjdk8-jre               8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14796       Low       2.0% (81st)     0.6           
+openjdk8-jre-base          8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14796       Low       2.0% (81st)     0.6           
+openjdk8-jre-lib           8.181.13-r0  8.272.10-r0                           apk           CVE-2020-14796       Low       2.0% (81st)     0.6           
+tomcat-embed-core          9.0.55       *9.0.124, 10.1.62, 11.0.29            java-archive  CVE-2026-116561      Critical  0.6% (51st)     0.6           
+tomcat-embed-core          9.0.55       *9.0.106, 10.1.42, 11.0.8             java-archive  CVE-2025-55668       Medium    1.0% (63rd)     0.6           
+tomcat-embed-core          9.0.55       9.0.106                               java-archive  GHSA-23hv-mwm6-g8jf  Medium    1.0% (63rd)     0.6           
+spring-expression          5.3.13       5.3.26                                java-archive  GHSA-564r-hj7v-mcr5  Medium    1.0% (63rd)     0.6           
+tomcat-embed-core          9.0.55       *9.0.119, 10.1.56, 11.0.23            java-archive  CVE-2026-55276       Critical  0.6% (50th)     0.5           
+tomcat-embed-core          9.0.55       9.0.119                               java-archive  GHSA-mqg3-r7h5-24x4  Critical  0.6% (50th)     0.5           
+libcom_err                 1.44.2-r0    1.44.2-r1                             apk           CVE-2019-5094        Medium    1.1% (67th)     0.5           
+tomcat-embed-core          9.0.55       *9.0.101, 10.1.37, 11.0.5             java-archive  CVE-2026-53404       High      0.7% (55th)     0.5           
+tomcat-embed-core          9.0.55       9.0.119                               java-archive  GHSA-h792-v28v-ppgr  High      0.7% (55th)     0.5           
+tomcat-embed-core          9.0.55       9.0.118                               java-archive  GHSA-fv25-8xcx-gqjc  High      0.7% (55th)     0.5           
+tomcat-embed-websocket     9.0.55       *9.0.118, 10.1.55, 11.0.22            java-archive  CVE-2026-42498       High      0.7% (55th)     0.5           
+tomcat-embed-core          9.0.55       *9.0.101, 10.1.37, 11.0.5             java-archive  CVE-2026-53434       Critical  0.6% (49th)     0.5           
+spring-webmvc              5.3.13                                             java-archive  GHSA-pc63-qcmh-9cmg  Critical  0.6% (47th)     0.5           
+tomcat-embed-core          9.0.55       *9.0.123, 10.1.61, 11.0.27            java-archive  CVE-2026-101296      Critical  0.6% (49th)     0.5           
+tomcat-embed-core          9.0.55       *9.0.121, 10.1.58, 11.0.25            java-archive  CVE-2026-65927       High      0.7% (54th)     0.5           
+jackson-core               2.13.0       2.18.11                               java-archive  GHSA-7hhh-6rmp-j9qf  High      0.6% (51st)     0.5           
+tomcat-embed-core          9.0.55       9.0.110                               java-archive  GHSA-hgrr-935x-pq79  Low       1.3% (72nd)     0.5           
+sqlite-libs                3.24.0-r0                                          apk           CVE-2020-15358       Medium    1.0% (65th)     0.5           
+log4j-core                 2.14.1       2.25.3                                java-archive  GHSA-vc5p-v9hr-52mj  Medium    0.8% (58th)     0.4           
+spring-web                 5.3.13       5.3.38                                java-archive  GHSA-2rmj-mq67-h97g  Medium    0.9% (59th)     0.4           
+sqlite-libs                3.24.0-r0                                          apk           CVE-2020-13434       Medium    1.0% (63rd)     0.4           
+spring-core                5.3.13       5.3.14                                java-archive  GHSA-6gf2-pvqw-37ph  Medium    0.9% (61st)     0.4           
+jackson-databind           2.13.0       2.18.11                               java-archive  GHSA-cxp5-3px4-pw24  High      0.6% (48th)     0.4           
+jackson-databind           2.13.0       2.18.11                               java-archive  GHSA-wv8q-qhhj-9h54  High      0.6% (48th)     0.4           
+tomcat-embed-core          9.0.55       9.0.116                               java-archive  GHSA-9m3c-qcxr-9x87  Medium    0.7% (54th)     0.4           
+tomcat-embed-core          9.0.55       *9.0.117, 10.1.54, 11.0.21            java-archive  CVE-2026-34483       High      0.5% (46th)     0.4           
+tomcat-embed-core          9.0.55       9.0.116                               java-archive  GHSA-rv64-5gf8-9qq8  High      0.5% (46th)     0.4           
+tomcat-embed-core          9.0.55       *9.0.116, 10.1.53, 11.0.20            java-archive  CVE-2026-25854       Medium    0.7% (54th)     0.4           
+tomcat-embed-websocket     9.0.55       *9.0.122, 10.1.60, 11.0.26            java-archive  CVE-2026-87022       High      0.5% (45th)     0.4           
+tomcat-embed-core          9.0.55       *9.0.117, 10.1.54, 11.0.21            java-archive  CVE-2026-34487       High      0.5% (45th)     0.4           
+tomcat-embed-core          9.0.55       9.0.117                               java-archive  GHSA-x4m4-345f-5h5g  High      0.5% (45th)     0.4           
+sqlite-libs                3.24.0-r0                                          apk           CVE-2020-13630       High      0.6% (49th)     0.4           
+tomcat-embed-core          9.0.55       *9.0.118, 10.1.55, 11.0.22            java-archive  CVE-2026-43513       High      0.5% (45th)     0.4           
+tomcat-embed-core          9.0.55       9.0.118                               java-archive  GHSA-5mp6-jrq3-r938  High      0.5% (45th)     0.4           
+tomcat-embed-core          9.0.55       *9.0.122, 10.1.60, 11.0.26            java-archive  CVE-2026-75973       High      0.5% (45th)     0.4           
+jackson-databind           2.13.0       2.18.10                               java-archive  GHSA-gx83-3vf8-gh7j  Medium    0.7% (55th)     0.4           
+spring-core                5.3.13                                             java-archive  GHSA-jmp9-x22r-554x  High      0.5% (44th)     0.4           
+jackson-core               2.13.0       2.18.8                                java-archive  GHSA-r7wm-3cxj-wff9  High      0.5% (41st)     0.4           
+tomcat-embed-core          9.0.55       *9.0.122, 10.1.60, 11.0.26            java-archive  CVE-2026-78383       High      0.5% (44th)     0.4           
+spring-webmvc              5.3.13       5.3.42                                java-archive  GHSA-w3c8-7r8f-9jp8  Medium    0.7% (55th)     0.4           
+sqlite-libs                3.24.0-r0                                          apk           CVE-2025-70873       High      0.5% (43rd)     0.4           
+tomcat-embed-core          9.0.55       *9.0.121, 10.1.58, 11.0.25            java-archive  CVE-2026-68569       High      0.5% (42nd)     0.4           
+tomcat-embed-core          9.0.55       *9.0.122, 10.1.60, 11.0.26            java-archive  CVE-2026-77762       High      0.5% (41st)     0.4           
+log4j-core                 2.14.1       2.25.4                                java-archive  GHSA-h383-gmxw-35v2  Medium    0.6% (49th)     0.3           
+log4j-core                 2.14.1       2.25.4                                java-archive  GHSA-6hg6-v5c8-fphq  Medium    0.6% (51st)     0.3           
+tomcat-embed-core          9.0.55       *9.0.121, 10.1.58, 11.0.25            java-archive  CVE-2026-66422       High      0.4% (39th)     0.3           
+tomcat-embed-core          9.0.55       *9.0.113, 10.1.50, 11.0.15            java-archive  CVE-2025-66614       Critical  0.4% (34th)     0.3           
+spring-boot                2.6.1                                              java-archive  GHSA-rc42-6c7j-7h5r  High      0.4% (40th)     0.3           
+libpng                     1.6.34-r1                                          apk           CVE-2025-64720       High      0.4% (40th)     0.3           
+log4j-api                  2.14.1       2.25.5                                java-archive  GHSA-qv9r-c865-cp47  Medium    0.6% (48th)     0.3           
+spring-context             5.3.13                                             java-archive  GHSA-4gc7-5j7h-4qph  Medium    0.6% (51st)     0.3           
+spring-web                 5.3.13                                             java-archive  GHSA-4gc7-5j7h-4qph  Medium    0.6% (51st)     0.3           
+tomcat-embed-core          9.0.55       *9.0.121, 10.1.58, 11.0.25            java-archive  CVE-2026-65183       High      0.4% (36th)     0.3           
+tomcat-embed-core          9.0.55       9.0.123                               java-archive  CVE-2026-80353       High      0.4% (35th)     0.3           
+tomcat-embed-websocket     9.0.55       *9.0.122, 10.1.60, 11.0.26            java-archive  CVE-2026-79677       High      0.4% (36th)     0.3           
+busybox                    1.28.4-r2                                          apk           CVE-2021-42374       Medium    0.6% (51st)     0.3           
+ssl_client                 1.28.4-r2                                          apk           CVE-2021-42374       Medium    0.6% (51st)     0.3           
+jackson-databind           2.13.0       2.18.10                               java-archive  GHSA-wjgm-6hv5-3cvf  Medium    0.6% (49th)     0.3           
+spring-webmvc              5.3.13                                             java-archive  GHSA-x23c-287f-qqv5  High      0.4% (36th)     0.3           
+tomcat-embed-core          9.0.55       *9.0.106, 10.1.42, 11.0.8             java-archive  CVE-2025-49124       High      0.4% (33rd)     0.3           
+tomcat-embed-websocket     9.0.55       *9.0.124, 10.1.62, 11.0.29            java-archive  CVE-2026-116600      High      0.4% (35th)     0.3           
+spring-expression          5.3.13                                             java-archive  GHSA-r5w3-xv2f-j59q  High      0.4% (34th)     0.3           
+sqlite-libs                3.24.0-r0                                          apk           CVE-2020-13631       Medium    0.7% (53rd)     0.3           
+musl                       1.1.19-r10                                         apk           CVE-2020-28928       Medium    0.7% (52nd)     0.3           
+tomcat-embed-core          9.0.55       *9.0.124, 10.1.62, 11.0.29            java-archive  CVE-2026-116830      High      0.4% (33rd)     0.3           
+tomcat-embed-core          9.0.55       *9.0.124, 10.1.62, 11.0.29            java-archive  CVE-2026-118233      High      0.4% (33rd)     0.3           
+tomcat-embed-core          9.0.55       *9.0.124, 10.1.62, 11.0.29            java-archive  CVE-2026-118436      High      0.4% (33rd)     0.3           
+sqlite-libs                3.24.0-r0                                          apk           CVE-2020-13435       Medium    0.6% (52nd)     0.3           
+tomcat-embed-core          9.0.55       *9.0.119, 10.1.56, 11.0.23            java-archive  CVE-2026-55955       Medium    0.5% (43rd)     0.3           
+libpng                     1.6.34-r1                                          apk           CVE-2025-66293       High      0.4% (34th)     0.3           
+spring-expression          5.3.13       5.3.39                                java-archive  GHSA-9cmq-m9j5-mvww  Medium    0.6% (48th)     0.3           
+jackson-databind           2.13.0       2.14.0                                java-archive  GHSA-3wrr-7qpf-2prh  Medium    0.5% (41st)     0.3           
+sqlite-libs                3.24.0-r0                                          apk           CVE-2026-119378      Medium    0.5% (43rd)     0.3           
+sqlite-libs                3.24.0-r0                                          apk           CVE-2020-13632       Medium    0.6% (50th)     0.3           
+musl                       1.1.19-r10                                         apk           CVE-2025-26519       High      0.4% (30th)     0.3           
+tomcat-embed-core          9.0.55       *10.1.58, 11.0.25                     java-archive  CVE-2026-73180       Medium    0.4% (40th)     0.3           
+sqlite-libs                3.24.0-r0                                          apk           CVE-2019-19645       Medium    0.6% (48th)     0.2           
+sqlite-libs                3.24.0-r0                                          apk           CVE-2026-119373      High      0.3% (26th)     0.2           
+spring-webmvc              5.3.13                                             java-archive  GHSA-4773-3jfm-qmx3  Medium    0.5% (40th)     0.2           
+tomcat-embed-core          9.0.55       9.0.113                               java-archive  GHSA-fpj8-gq4v-p354  Medium    0.4% (34th)     0.2           
+sqlite-libs                3.24.0-r0                                          apk           CVE-2026-11824       High      0.3% (25th)     0.2           
+tomcat-embed-core          9.0.55       *9.0.113, 10.1.50, 11.0.15            java-archive  CVE-2026-24733       Low       0.6% (49th)     0.2           
+sqlite-libs                3.24.0-r0                                          apk           CVE-2026-119591      Medium    0.4% (38th)     0.2           
+openjdk8                   8.181.13-r0  8.222.10-r0                           apk           CVE-2019-2745        Medium    0.5% (41st)     0.2           
+openjdk8-jre               8.181.13-r0  8.222.10-r0                           apk           CVE-2019-2745        Medium    0.5% (41st)     0.2           
+openjdk8-jre-base          8.181.13-r0  8.222.10-r0                           apk           CVE-2019-2745        Medium    0.5% (41st)     0.2           
+openjdk8-jre-lib           8.181.13-r0  8.222.10-r0                           apk           CVE-2019-2745        Medium    0.5% (41st)     0.2           
+sqlite-libs                3.24.0-r0                                          apk           CVE-2026-119379      High      0.3% (21st)     0.2           
+libpng                     1.6.34-r1                                          apk           CVE-2025-65018       High      0.3% (21st)     0.2           
+spring-webmvc              5.3.13                                             java-archive  GHSA-72pg-x5f8-j25j  Medium    0.4% (32nd)     0.2           
+spring-expression          5.3.13                                             java-archive  GHSA-wxpp-56q6-5pcg  Medium    0.4% (34th)     0.2           
+jackson-databind           2.13.0       2.18.9                                java-archive  GHSA-5gvw-p9qm-jgwh  Medium    0.3% (30th)     0.2           
+spring-expression          5.3.13                                             java-archive  GHSA-775g-4xr8-78h8  High      0.3% (19th)     0.2           
+jackson-databind           2.13.0       2.18.9                                java-archive  GHSA-5jmj-h7xm-6q6v  Medium    0.4% (34th)     0.2           
+sqlite-libs                3.24.0-r0                                          apk           CVE-2026-119375      Medium    0.3% (30th)     0.2           
+sqlite-libs                3.24.0-r0                                          apk           CVE-2026-119376      Medium    0.3% (29th)     0.2           
+busybox                    1.28.4-r2                                          apk           CVE-2021-42376       Medium    0.4% (39th)     0.2           
+ssl_client                 1.28.4-r2                                          apk           CVE-2021-42376       Medium    0.4% (39th)     0.2           
+spring-webmvc              5.3.13                                             java-archive  GHSA-mq64-j8f9-9gcj  Medium    0.3% (29th)     0.2           
+tomcat-embed-core          9.0.55       9.0.106                               java-archive  GHSA-42wg-hm62-jcwg  Medium    0.4% (33rd)     0.2           
+tomcat-embed-core          9.0.55       *9.0.116, 10.1.53, 11.0.20            java-archive  CVE-2026-32990       Medium    0.4% (31st)     0.2           
+busybox                    1.28.4-r2                                          apk           CVE-2025-60876       Medium    0.3% (25th)     0.2           
+ssl_client                 1.28.4-r2                                          apk           CVE-2025-60876       Medium    0.3% (25th)     0.2           
+spring-webmvc              5.3.13                                             java-archive  GHSA-6p4f-wcwh-5vvm  Medium    0.3% (30th)     0.2           
+sqlite-libs                3.24.0-r0                                          apk           CVE-2026-119374      High      0.2% (14th)     0.2           
+tomcat-embed-core          9.0.55       *9.0.122, 10.1.60, 11.0.26            java-archive  CVE-2026-77756       Low       0.5% (46th)     0.2           
+tomcat-embed-core          9.0.55       *9.0.124, 10.1.62, 11.0.29            java-archive  CVE-2026-106012      High      0.2% (14th)     0.2           
+tomcat-embed-core          9.0.55       *9.0.124, 10.1.62, 11.0.29            java-archive  CVE-2026-121649      Medium    0.3% (25th)     0.2           
+sqlite-libs                3.24.0-r0                                          apk           CVE-2026-119371      Medium    0.3% (22nd)     0.2           
+libpng                     1.6.34-r1                                          apk           CVE-2026-22695       High      0.2% (13th)     0.2           
+jackson-databind           2.13.0       2.18.8                                java-archive  GHSA-hgj6-7826-r7m5  Medium    0.3% (22nd)     0.1           
+musl                       1.1.19-r10                                         apk           CVE-2026-40200       High      0.2% (7th)      0.1           
+jackson-databind           2.13.0       2.18.9                                java-archive  GHSA-vvgp-rfg2-7rr6  Medium    0.3% (20th)     0.1           
+spring-context             5.3.13                                             java-archive  GHSA-4wp7-92pw-q264  Low       0.5% (40th)     0.1           
+tomcat-embed-core          9.0.55       *9.0.118, 10.1.55, 11.0.22            java-archive  CVE-2026-43514       Low       0.4% (32nd)     0.1           
+tomcat-embed-core          9.0.55       9.0.118                               java-archive  GHSA-9m89-8frq-c98c  Low       0.4% (32nd)     0.1           
+spring-webmvc              5.3.13                                             java-archive  GHSA-3chg-m5w7-qfv5  High      0.2% (5th)      0.1           
+libpng                     1.6.34-r1                                          apk           CVE-2025-64505       Medium    0.2% (10th)     0.1           
+spring-core                5.3.13                                             java-archive  GHSA-659m-px2c-25wj  Low       0.3% (28th)     0.1           
+sqlite-libs                3.24.0-r0                                          apk           CVE-2026-11822       Medium    0.2% (9th)      0.1           
+libpng                     1.6.34-r1                                          apk           CVE-2026-34757       Medium    0.2% (12th)     0.1           
+spring-web                 5.3.13                                             java-archive  GHSA-549f-4rpc-3rw9  Medium    0.2% (8th)      0.1           
+sqlite-libs                3.24.0-r0                                          apk           CVE-2026-119372      Medium    0.2% (8th)      0.1           
+spring-boot                2.6.1                                              java-archive  GHSA-wwpq-f5c3-7hvx  High      0.1% (3rd)      0.1           
+alsa-lib                   1.1.6-r0                                           apk           CVE-2026-56109       High      0.1% (3rd)      0.1           
+libpng                     1.6.34-r1                                          apk           CVE-2026-22801       High      0.1% (2nd)      < 0.1         
+spring-webmvc              5.3.13                                             java-archive  GHSA-cjpg-rgq5-fr37  Medium    0.2% (8th)      < 0.1         
+tomcat-embed-core          9.0.55       *9.0.122, 10.1.60, 11.0.26            java-archive  CVE-2026-73581       Medium    0.2% (5th)      < 0.1         
+alsa-lib                   1.1.6-r0                                           apk           CVE-2026-90781       Medium    0.2% (7th)      < 0.1         
+libpng                     1.6.34-r1                                          apk           CVE-2025-64506       Medium    0.1% (4th)      < 0.1         
+spring-webmvc              5.3.13                                             java-archive  GHSA-957g-f97v-vppc  Medium    0.2% (4th)      < 0.1         
+spring-webmvc              5.3.13                                             java-archive  GHSA-wg35-8jpf-2xv3  Low       0.2% (16th)     < 0.1         
+spring-webmvc              5.3.13                                             java-archive  GHSA-h3qp-gqrc-q736  Medium    0.1% (3rd)      < 0.1         
+spring-expression          5.3.13                                             java-archive  GHSA-9f52-rjqv-25qv  Low       0.2% (7th)      < 0.1         
+busybox                    1.28.4-r2                                          apk           CVE-2025-46394       Low       0.2% (8th)      < 0.1         
+ssl_client                 1.28.4-r2                                          apk           CVE-2025-46394       Low       0.2% (8th)      < 0.1         
+alsa-lib                   1.1.6-r0                                           apk           CVE-2026-96674       Medium    0.1% (1st)      < 0.1         
+alsa-lib                   1.1.6-r0                                           apk           CVE-2026-96675       Medium    0.1% (1st)      < 0.1         
+busybox                    1.28.4-r2                                          apk           CVE-2024-58251       Low       0.2% (7th)      < 0.1         
+ssl_client                 1.28.4-r2                                          apk           CVE-2024-58251       Low       0.2% (7th)      < 0.1         
+sqlite-libs                3.24.0-r0                                          apk           CVE-2026-119377      Low       0.2% (5th)      < 0.1         
+spring-webmvc              5.3.13                                             java-archive  GHSA-6hcq-hmm3-jj3c  Low       0.1% (2nd)      < 0.1
+104 packages from EOL distro "alpine 3.8.2" - vulnerability data may be incomplete or outdated; consider upgrading to a supported version
